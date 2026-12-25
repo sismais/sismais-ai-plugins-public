@@ -19,7 +19,7 @@ jobs:
           node-version: '20'
 
       - name: Run validator tests
-        run: node --test tests/validate.test.mjs
+        run: node --test tests/validate.test.mjs tests/video-ia.test.mjs
 
       - name: Validate marketplace structure
         run: node scripts/validate.mjs .
