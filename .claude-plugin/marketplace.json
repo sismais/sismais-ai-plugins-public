@@ -24,6 +24,14 @@
       "version": "0.2.0",
       "category": "fiscal",
       "tags": ["fiscal", "tributario", "nfe", "nfce", "nfse", "sefaz", "brasil"]
+    },
+    {
+      "name": "video-ia",
+      "source": "./plugins/video-ia",
+      "description": "Planeja, produz e confere vídeos com IA, do roteiro à montagem sincronizada.",
+      "version": "0.1.0",
+      "category": "content",
+      "tags": ["video", "ia", "roteiro", "audio", "ffmpeg"]
     }
   ]
 }

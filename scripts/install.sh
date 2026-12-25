@@ -97,6 +97,7 @@ echo
 info "Plugins disponíveis no marketplace público:"
 info "  [x] hello-sismais            — validador de instalação (sempre habilitado)"
 info "  [ ] consultor-fiscal-sismais — consultor fiscal NF-e/NFC-e/NFS-e"
+info "      video-ia                 — para instalar, use /plugin install video-ia@sismais no Claude Code"
 echo
 read -r -p "Habilitar 'consultor-fiscal-sismais' agora? [s/N] " want_fiscal
 echo
